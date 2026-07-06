@@ -1,4 +1,65 @@
 baseURL = 'https://example.org/'
-locale = 'en-us'
-title = 'My New Hugo Project'
+locale = 'zh-cn'
+title = '我的博客'
 theme = 'hugo-PaperMod'
+defaultContentLanguage = 'zh-cn'
+
+paginate = 5
+
+enableInlineShortcodes = true
+enableRobotsTXT = true
+enableEmoji = true
+
+[params]
+  env = 'production'
+  description = '一个极简博客'
+  mainSections = ['posts']
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = false
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowRssButtonInSectionTermList = false
+  ShowAllPagesInArchive = true
+  ShowPageNums = true
+  ShowToc = false
+
+  homeInfoParams.Title = '你好，欢迎来到我的博客'
+  homeInfoParams.Content = '这里记录了我的思考和见闻'
+
+  socialIcons = []
+
+[params.label]
+  text = '我的博客'
+
+[languages.zh-cn]
+  languageName = '中文'
+  weight = 1
+
+  [languages.zh-cn.params]
+    description = '一个极简博客'
+
+  [[languages.zh-cn.menu.main]]
+    identifier = 'home'
+    name = '首页'
+    url = '/'
+    weight = 1
+
+  [[languages.zh-cn.menu.main]]
+    identifier = 'posts'
+    name = '文章'
+    url = '/posts/'
+    weight = 2
+
+  [[languages.zh-cn.menu.main]]
+    identifier = 'archives'
+    name = '归档'
+    url = '/archives/'
+    weight = 3
+
+  [[languages.zh-cn.menu.main]]
+    identifier = 'about'
+    name = '关于'
+    url = '/about/'
+    weight = 4
